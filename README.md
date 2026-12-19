@@ -1,6 +1,6 @@
 # Shadowrun 2E: Street Samurai Catalog
 
-A Foundry VTT V13 module bringing *Street Samurai Catalog* (FASA 7104a) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The catalog's weapons, ammunition, armor, cyberware, gear and vehicles.
+A Foundry VTT module bringing *Street Samurai Catalog* (FASA 7104a) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The catalog's weapons, ammunition, armor, cyberware, gear and vehicles.
 
 ## Contents
 
@@ -19,7 +19,7 @@ A Foundry VTT V13 module bringing *Street Samurai Catalog* (FASA 7104a) to the [
 
 ## Requirements
 
-- Foundry VTT V13
+- Foundry VTT V13 or V14
 - The `sr2e` system, version 0.9.2 or later
 
 ## Installation
